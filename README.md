@@ -1,40 +1,78 @@
-# 🌱 GreenRoots - Frontend  
+# 🌱 GreenRoots - Frontend
 
-## 📌 Description  
+> Interface React/TypeScript pour une plateforme de vente d'arbres avec suivi de plantation  
+> ⚠️ Projet en cours de refactoring et restructuration
 
-**GreenRoots** est une plateforme de **vente d’arbres**, où chaque achat contribue à la reforestation.  
-Les utilisateurs peuvent acheter des arbres, suivre leurs commandes et explorer les différentes espèces disponibles.  
-L’objectif est de **faciliter l’engagement écologique** via une expérience utilisateur fluide et intuitive.  
-
-## 🎯 Besoins Fonctionnels (Minimum Viable Product - MVP)  
-
-✅ **Landing Page** : Présentation de GreenRoots et mise en avant de certains arbres.  
-✅ **Système d’inscription et de connexion** (JWT).  
-✅ **Gestion des arbres** (Ajout, modification, suppression – côté admin).  
-✅ **Détails des arbres** accessibles avant achat.  
-✅ **Achat d’un arbre** (avec un **faux tunnel de paiement** pour le MVP).  
-✅ **Suivi des commandes** pour les utilisateurs.  
-✅ **Filtres** par catégories pour faciliter la recherche.  
-
-## 🚀 Technologies Utilisées  
-
-| Technologie      | Rôle |
-|-----------------|------|
-| **React + Vite** | Développement rapide et performant |
-| **TypeScript**   | Sécurisation et typage du code |
-| **Tailwind CSS** | Stylisation rapide et responsive |
-| **Zustand**      | Gestion de l’état global |
-| **JWT-decode**   | Décodage des tokens d’authentification |
-| **Leaflet**      | Affichage interactif des plantations sur une carte |
-| **IziToast**     | Notifications et feedback utilisateur |
+**🔗 Backend API :** [greenroots-backend](https://github.com/Nexdevjnr/greenroots-backend)  
+**🚀 Démo :** En cours de déploiement
 
 ---
 
-💡 Développé par :
+## 📌 Description
 
-Ludovic Thibault 🚀
-Léo Khatchatourian 🚀
-💡 En collaboration avec l'équipe back-end du projet :
+**GreenRoots** est une plateforme de **vente d'arbres** où chaque achat contribue à la reforestation.  
+Les utilisateurs peuvent acheter des arbres, suivre leurs commandes et explorer les différentes espèces disponibles.
 
-Donovan Grout
-Nathan Begue
+---
+
+## 🎯 Fonctionnalités
+
+**✅ Implémentées**
+
+- Landing Page avec mise en avant des arbres
+- Système d'inscription et connexion (JWT)
+- Catalogue d'arbres avec filtres par catégories
+- Panier d'achat
+- Intégration paiement Stripe
+- Suivi des commandes avec carte interactive (Leaflet)
+- Interface d'administration
+
+**🚧 En cours**
+
+- Refactoring de l'architecture
+- Optimisation du code
+- Amélioration UX/UI
+- Déploiement production
+
+---
+
+## 🚀 Stack Technique
+
+| Technologie         | Rôle                |
+| ------------------- | ------------------- |
+| **React 19**        | Framework frontend  |
+| **TypeScript**      | Typage strict       |
+| **Vite**            | Build tool          |
+| **Tailwind CSS v4** | Stylisation         |
+| **Zustand**         | State management    |
+| **React Router v7** | Navigation          |
+| **Stripe React**    | Paiements           |
+| **Leaflet**         | Cartes interactives |
+| **IziToast**        | Notifications       |
+
+---
+
+## 🛠️ Installation
+
+```bash
+npm install
+
+# Configuration .env :
+# VITE_API_URL=http://localhost:3000
+# VITE_STRIPE_PUBLIC_KEY=pk_test_...
+
+npm run dev
+```
+
+**Note :** Nécessite que le backend soit lancé localement. Car pas déployé pour le moment.
+
+---
+
+## 📝 Note sur l'état du projet
+
+Ce projet frontend est fonctionnel mais en cours de restructuration pour améliorer l'organisation du code et suivre les meilleures pratiques d'architecture React/TypeScript.
+
+---
+
+**Léo Khatchatourian** - Développeur Full-Stack  
+📧 contact.leokha@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/léo-khatchatourian)
